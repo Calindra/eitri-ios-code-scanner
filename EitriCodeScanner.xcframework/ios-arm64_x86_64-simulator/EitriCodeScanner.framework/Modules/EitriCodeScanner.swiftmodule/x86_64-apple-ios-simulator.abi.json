@@ -1,0 +1,3271 @@
+{
+  "ABIRoot": {
+    "kind": "Root",
+    "name": "EitriCodeScanner",
+    "printedName": "EitriCodeScanner",
+    "children": [
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "EitriCodeScanner"
+      },
+      {
+        "kind": "Import",
+        "name": "AVFoundation",
+        "printedName": "AVFoundation",
+        "declKind": "Import",
+        "moduleName": "EitriCodeScanner"
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "EitriCodeScanner"
+      },
+      {
+        "kind": "Import",
+        "name": "CodeScanner",
+        "printedName": "CodeScanner",
+        "declKind": "Import",
+        "moduleName": "EitriCodeScanner",
+        "declAttributes": [
+          "AccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "os.log",
+        "printedName": "os.log",
+        "declKind": "Import",
+        "moduleName": "EitriCodeScanner"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "EitriCodeScanner"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "CodeFormats",
+        "printedName": "CodeFormats",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "qr_code",
+            "printedName": "qr_code",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(EitriCodeScanner.CodeFormats.Type) -> EitriCodeScanner.CodeFormats",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CodeFormats",
+                    "printedName": "EitriCodeScanner.CodeFormats",
+                    "usr": "s:16EitriCodeScanner0B7FormatsO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "EitriCodeScanner.CodeFormats.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CodeFormats",
+                        "printedName": "EitriCodeScanner.CodeFormats",
+                        "usr": "s:16EitriCodeScanner0B7FormatsO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:16EitriCodeScanner0B7FormatsO7qr_codeyA2CmF",
+            "mangledName": "$s16EitriCodeScanner0B7FormatsO7qr_codeyA2CmF",
+            "moduleName": "EitriCodeScanner"
+          },
+          {
+            "kind": "Var",
+            "name": "aztec",
+            "printedName": "aztec",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(EitriCodeScanner.CodeFormats.Type) -> EitriCodeScanner.CodeFormats",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CodeFormats",
+                    "printedName": "EitriCodeScanner.CodeFormats",
+                    "usr": "s:16EitriCodeScanner0B7FormatsO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "EitriCodeScanner.CodeFormats.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CodeFormats",
+                        "printedName": "EitriCodeScanner.CodeFormats",
+                        "usr": "s:16EitriCodeScanner0B7FormatsO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:16EitriCodeScanner0B7FormatsO5aztecyA2CmF",
+            "mangledName": "$s16EitriCodeScanner0B7FormatsO5aztecyA2CmF",
+            "moduleName": "EitriCodeScanner"
+          },
+          {
+            "kind": "Var",
+            "name": "data_matrix",
+            "printedName": "data_matrix",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(EitriCodeScanner.CodeFormats.Type) -> EitriCodeScanner.CodeFormats",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CodeFormats",
+                    "printedName": "EitriCodeScanner.CodeFormats",
+                    "usr": "s:16EitriCodeScanner0B7FormatsO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "EitriCodeScanner.CodeFormats.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CodeFormats",
+                        "printedName": "EitriCodeScanner.CodeFormats",
+                        "usr": "s:16EitriCodeScanner0B7FormatsO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:16EitriCodeScanner0B7FormatsO11data_matrixyA2CmF",
+            "mangledName": "$s16EitriCodeScanner0B7FormatsO11data_matrixyA2CmF",
+            "moduleName": "EitriCodeScanner"
+          },
+          {
+            "kind": "Var",
+            "name": "pdf417",
+            "printedName": "pdf417",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(EitriCodeScanner.CodeFormats.Type) -> EitriCodeScanner.CodeFormats",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CodeFormats",
+                    "printedName": "EitriCodeScanner.CodeFormats",
+                    "usr": "s:16EitriCodeScanner0B7FormatsO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "EitriCodeScanner.CodeFormats.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CodeFormats",
+                        "printedName": "EitriCodeScanner.CodeFormats",
+                        "usr": "s:16EitriCodeScanner0B7FormatsO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:16EitriCodeScanner0B7FormatsO6pdf417yA2CmF",
+            "mangledName": "$s16EitriCodeScanner0B7FormatsO6pdf417yA2CmF",
+            "moduleName": "EitriCodeScanner"
+          },
+          {
+            "kind": "Var",
+            "name": "code_128",
+            "printedName": "code_128",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(EitriCodeScanner.CodeFormats.Type) -> EitriCodeScanner.CodeFormats",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CodeFormats",
+                    "printedName": "EitriCodeScanner.CodeFormats",
+                    "usr": "s:16EitriCodeScanner0B7FormatsO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "EitriCodeScanner.CodeFormats.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CodeFormats",
+                        "printedName": "EitriCodeScanner.CodeFormats",
+                        "usr": "s:16EitriCodeScanner0B7FormatsO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:16EitriCodeScanner0B7FormatsO8code_128yA2CmF",
+            "mangledName": "$s16EitriCodeScanner0B7FormatsO8code_128yA2CmF",
+            "moduleName": "EitriCodeScanner"
+          },
+          {
+            "kind": "Var",
+            "name": "ean_13",
+            "printedName": "ean_13",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(EitriCodeScanner.CodeFormats.Type) -> EitriCodeScanner.CodeFormats",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CodeFormats",
+                    "printedName": "EitriCodeScanner.CodeFormats",
+                    "usr": "s:16EitriCodeScanner0B7FormatsO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "EitriCodeScanner.CodeFormats.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CodeFormats",
+                        "printedName": "EitriCodeScanner.CodeFormats",
+                        "usr": "s:16EitriCodeScanner0B7FormatsO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:16EitriCodeScanner0B7FormatsO6ean_13yA2CmF",
+            "mangledName": "$s16EitriCodeScanner0B7FormatsO6ean_13yA2CmF",
+            "moduleName": "EitriCodeScanner"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(rawValue:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "EitriCodeScanner.CodeFormats?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CodeFormats",
+                    "printedName": "EitriCodeScanner.CodeFormats",
+                    "usr": "s:16EitriCodeScanner0B7FormatsO"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:16EitriCodeScanner0B7FormatsO8rawValueACSgSS_tcfc",
+            "mangledName": "$s16EitriCodeScanner0B7FormatsO8rawValueACSgSS_tcfc",
+            "moduleName": "EitriCodeScanner",
+            "implicit": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "rawValue",
+            "printedName": "rawValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:16EitriCodeScanner0B7FormatsO8rawValueSSvp",
+            "mangledName": "$s16EitriCodeScanner0B7FormatsO8rawValueSSvp",
+            "moduleName": "EitriCodeScanner",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16EitriCodeScanner0B7FormatsO8rawValueSSvg",
+                "mangledName": "$s16EitriCodeScanner0B7FormatsO8rawValueSSvg",
+                "moduleName": "EitriCodeScanner",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:16EitriCodeScanner0B7FormatsO",
+        "mangledName": "$s16EitriCodeScanner0B7FormatsO",
+        "moduleName": "EitriCodeScanner",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "enumRawTypeName": "String",
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "RawRepresentable",
+            "printedName": "RawRepresentable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "RawValue",
+                "printedName": "RawValue",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:SY",
+            "mangledName": "$sSY"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "CodeScannerSkin",
+        "printedName": "CodeScannerSkin",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "barcode_portrait",
+            "printedName": "barcode_portrait",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(EitriCodeScanner.CodeScannerSkin.Type) -> EitriCodeScanner.CodeScannerSkin",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CodeScannerSkin",
+                    "printedName": "EitriCodeScanner.CodeScannerSkin",
+                    "usr": "s:16EitriCodeScanner0bC4SkinO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "EitriCodeScanner.CodeScannerSkin.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CodeScannerSkin",
+                        "printedName": "EitriCodeScanner.CodeScannerSkin",
+                        "usr": "s:16EitriCodeScanner0bC4SkinO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:16EitriCodeScanner0bC4SkinO16barcode_portraityA2CmF",
+            "mangledName": "$s16EitriCodeScanner0bC4SkinO16barcode_portraityA2CmF",
+            "moduleName": "EitriCodeScanner"
+          },
+          {
+            "kind": "Var",
+            "name": "barcode_landscape",
+            "printedName": "barcode_landscape",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(EitriCodeScanner.CodeScannerSkin.Type) -> EitriCodeScanner.CodeScannerSkin",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CodeScannerSkin",
+                    "printedName": "EitriCodeScanner.CodeScannerSkin",
+                    "usr": "s:16EitriCodeScanner0bC4SkinO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "EitriCodeScanner.CodeScannerSkin.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CodeScannerSkin",
+                        "printedName": "EitriCodeScanner.CodeScannerSkin",
+                        "usr": "s:16EitriCodeScanner0bC4SkinO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:16EitriCodeScanner0bC4SkinO17barcode_landscapeyA2CmF",
+            "mangledName": "$s16EitriCodeScanner0bC4SkinO17barcode_landscapeyA2CmF",
+            "moduleName": "EitriCodeScanner"
+          },
+          {
+            "kind": "Var",
+            "name": "qr_code",
+            "printedName": "qr_code",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(EitriCodeScanner.CodeScannerSkin.Type) -> EitriCodeScanner.CodeScannerSkin",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CodeScannerSkin",
+                    "printedName": "EitriCodeScanner.CodeScannerSkin",
+                    "usr": "s:16EitriCodeScanner0bC4SkinO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "EitriCodeScanner.CodeScannerSkin.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CodeScannerSkin",
+                        "printedName": "EitriCodeScanner.CodeScannerSkin",
+                        "usr": "s:16EitriCodeScanner0bC4SkinO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:16EitriCodeScanner0bC4SkinO7qr_codeyA2CmF",
+            "mangledName": "$s16EitriCodeScanner0bC4SkinO7qr_codeyA2CmF",
+            "moduleName": "EitriCodeScanner"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(rawValue:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "EitriCodeScanner.CodeScannerSkin?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CodeScannerSkin",
+                    "printedName": "EitriCodeScanner.CodeScannerSkin",
+                    "usr": "s:16EitriCodeScanner0bC4SkinO"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:16EitriCodeScanner0bC4SkinO8rawValueACSgSS_tcfc",
+            "mangledName": "$s16EitriCodeScanner0bC4SkinO8rawValueACSgSS_tcfc",
+            "moduleName": "EitriCodeScanner",
+            "implicit": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "rawValue",
+            "printedName": "rawValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:16EitriCodeScanner0bC4SkinO8rawValueSSvp",
+            "mangledName": "$s16EitriCodeScanner0bC4SkinO8rawValueSSvp",
+            "moduleName": "EitriCodeScanner",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16EitriCodeScanner0bC4SkinO8rawValueSSvg",
+                "mangledName": "$s16EitriCodeScanner0bC4SkinO8rawValueSSvg",
+                "moduleName": "EitriCodeScanner",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:16EitriCodeScanner0bC4SkinO",
+        "mangledName": "$s16EitriCodeScanner0bC4SkinO",
+        "moduleName": "EitriCodeScanner",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "enumRawTypeName": "String",
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "RawRepresentable",
+            "printedName": "RawRepresentable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "RawValue",
+                "printedName": "RawValue",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:SY",
+            "mangledName": "$sSY"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "CodeScannerButton",
+        "printedName": "CodeScannerButton",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "torch",
+            "printedName": "torch",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(EitriCodeScanner.CodeScannerButton.Type) -> EitriCodeScanner.CodeScannerButton",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CodeScannerButton",
+                    "printedName": "EitriCodeScanner.CodeScannerButton",
+                    "usr": "s:16EitriCodeScanner0bC6ButtonO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "EitriCodeScanner.CodeScannerButton.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CodeScannerButton",
+                        "printedName": "EitriCodeScanner.CodeScannerButton",
+                        "usr": "s:16EitriCodeScanner0bC6ButtonO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:16EitriCodeScanner0bC6ButtonO5torchyA2CmF",
+            "mangledName": "$s16EitriCodeScanner0bC6ButtonO5torchyA2CmF",
+            "moduleName": "EitriCodeScanner"
+          },
+          {
+            "kind": "Var",
+            "name": "manualInput",
+            "printedName": "manualInput",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(EitriCodeScanner.CodeScannerButton.Type) -> EitriCodeScanner.CodeScannerButton",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CodeScannerButton",
+                    "printedName": "EitriCodeScanner.CodeScannerButton",
+                    "usr": "s:16EitriCodeScanner0bC6ButtonO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "EitriCodeScanner.CodeScannerButton.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CodeScannerButton",
+                        "printedName": "EitriCodeScanner.CodeScannerButton",
+                        "usr": "s:16EitriCodeScanner0bC6ButtonO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:16EitriCodeScanner0bC6ButtonO11manualInputyA2CmF",
+            "mangledName": "$s16EitriCodeScanner0bC6ButtonO11manualInputyA2CmF",
+            "moduleName": "EitriCodeScanner"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(rawValue:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "EitriCodeScanner.CodeScannerButton?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CodeScannerButton",
+                    "printedName": "EitriCodeScanner.CodeScannerButton",
+                    "usr": "s:16EitriCodeScanner0bC6ButtonO"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:16EitriCodeScanner0bC6ButtonO8rawValueACSgSS_tcfc",
+            "mangledName": "$s16EitriCodeScanner0bC6ButtonO8rawValueACSgSS_tcfc",
+            "moduleName": "EitriCodeScanner",
+            "implicit": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "rawValue",
+            "printedName": "rawValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:16EitriCodeScanner0bC6ButtonO8rawValueSSvp",
+            "mangledName": "$s16EitriCodeScanner0bC6ButtonO8rawValueSSvp",
+            "moduleName": "EitriCodeScanner",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16EitriCodeScanner0bC6ButtonO8rawValueSSvg",
+                "mangledName": "$s16EitriCodeScanner0bC6ButtonO8rawValueSSvg",
+                "moduleName": "EitriCodeScanner",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:16EitriCodeScanner0bC6ButtonO",
+        "mangledName": "$s16EitriCodeScanner0bC6ButtonO",
+        "moduleName": "EitriCodeScanner",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "enumRawTypeName": "String",
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "RawRepresentable",
+            "printedName": "RawRepresentable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "RawValue",
+                "printedName": "RawValue",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:SY",
+            "mangledName": "$sSY"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "LaserAnimation",
+        "printedName": "LaserAnimation",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "enabled",
+            "printedName": "enabled",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:16EitriCodeScanner14LaserAnimationV7enabledSbvp",
+            "mangledName": "$s16EitriCodeScanner14LaserAnimationV7enabledSbvp",
+            "moduleName": "EitriCodeScanner",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16EitriCodeScanner14LaserAnimationV7enabledSbvg",
+                "mangledName": "$s16EitriCodeScanner14LaserAnimationV7enabledSbvg",
+                "moduleName": "EitriCodeScanner",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "color",
+            "printedName": "color",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:16EitriCodeScanner14LaserAnimationV5colorSSvp",
+            "mangledName": "$s16EitriCodeScanner14LaserAnimationV5colorSSvp",
+            "moduleName": "EitriCodeScanner",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16EitriCodeScanner14LaserAnimationV5colorSSvg",
+                "mangledName": "$s16EitriCodeScanner14LaserAnimationV5colorSSvg",
+                "moduleName": "EitriCodeScanner",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(data:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "LaserAnimation",
+                "printedName": "EitriCodeScanner.LaserAnimation",
+                "usr": "s:16EitriCodeScanner14LaserAnimationV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Dictionary",
+                "printedName": "[Swift.String : Any]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProtocolComposition",
+                    "printedName": "Any"
+                  }
+                ],
+                "usr": "s:SD"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:16EitriCodeScanner14LaserAnimationV4dataACSDySSypG_tcfc",
+            "mangledName": "$s16EitriCodeScanner14LaserAnimationV4dataACSDySSypG_tcfc",
+            "moduleName": "EitriCodeScanner",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:16EitriCodeScanner14LaserAnimationV",
+        "mangledName": "$s16EitriCodeScanner14LaserAnimationV",
+        "moduleName": "EitriCodeScanner",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "CodeScannerInput",
+        "printedName": "CodeScannerInput",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "formats",
+            "printedName": "formats",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "[EitriCodeScanner.CodeFormats]?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[EitriCodeScanner.CodeFormats]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CodeFormats",
+                        "printedName": "EitriCodeScanner.CodeFormats",
+                        "usr": "s:16EitriCodeScanner0B7FormatsO"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:16EitriCodeScanner0bC5InputV7formatsSayAA0B7FormatsOGSgvp",
+            "mangledName": "$s16EitriCodeScanner0bC5InputV7formatsSayAA0B7FormatsOGSgvp",
+            "moduleName": "EitriCodeScanner",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "[EitriCodeScanner.CodeFormats]?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Array",
+                        "printedName": "[EitriCodeScanner.CodeFormats]",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "CodeFormats",
+                            "printedName": "EitriCodeScanner.CodeFormats",
+                            "usr": "s:16EitriCodeScanner0B7FormatsO"
+                          }
+                        ],
+                        "usr": "s:Sa"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16EitriCodeScanner0bC5InputV7formatsSayAA0B7FormatsOGSgvg",
+                "mangledName": "$s16EitriCodeScanner0bC5InputV7formatsSayAA0B7FormatsOGSgvg",
+                "moduleName": "EitriCodeScanner",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "layout",
+            "printedName": "layout",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "EitriCodeScanner.CodeScannerLayout?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CodeScannerLayout",
+                    "printedName": "EitriCodeScanner.CodeScannerLayout",
+                    "usr": "s:16EitriCodeScanner0bC6LayoutV"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:16EitriCodeScanner0bC5InputV6layoutAA0bC6LayoutVSgvp",
+            "mangledName": "$s16EitriCodeScanner0bC5InputV6layoutAA0bC6LayoutVSgvp",
+            "moduleName": "EitriCodeScanner",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "EitriCodeScanner.CodeScannerLayout?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CodeScannerLayout",
+                        "printedName": "EitriCodeScanner.CodeScannerLayout",
+                        "usr": "s:16EitriCodeScanner0bC6LayoutV"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16EitriCodeScanner0bC5InputV6layoutAA0bC6LayoutVSgvg",
+                "mangledName": "$s16EitriCodeScanner0bC5InputV6layoutAA0bC6LayoutVSgvg",
+                "moduleName": "EitriCodeScanner",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(data:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "CodeScannerInput",
+                "printedName": "EitriCodeScanner.CodeScannerInput",
+                "usr": "s:16EitriCodeScanner0bC5InputV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Dictionary",
+                "printedName": "[Swift.String : Any]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProtocolComposition",
+                    "printedName": "Any"
+                  }
+                ],
+                "usr": "s:SD"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:16EitriCodeScanner0bC5InputV4dataACSDySSypG_tcfc",
+            "mangledName": "$s16EitriCodeScanner0bC5InputV4dataACSDySSypG_tcfc",
+            "moduleName": "EitriCodeScanner",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:16EitriCodeScanner0bC5InputV",
+        "mangledName": "$s16EitriCodeScanner0bC5InputV",
+        "moduleName": "EitriCodeScanner",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "CodeScannerSkinConfig",
+        "printedName": "CodeScannerSkinConfig",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "code",
+            "printedName": "code",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "EitriCodeScanner.CodeScannerSkin?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CodeScannerSkin",
+                    "printedName": "EitriCodeScanner.CodeScannerSkin",
+                    "usr": "s:16EitriCodeScanner0bC4SkinO"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:16EitriCodeScanner0bC10SkinConfigV4codeAA0bcD0OSgvp",
+            "mangledName": "$s16EitriCodeScanner0bC10SkinConfigV4codeAA0bcD0OSgvp",
+            "moduleName": "EitriCodeScanner",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "EitriCodeScanner.CodeScannerSkin?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CodeScannerSkin",
+                        "printedName": "EitriCodeScanner.CodeScannerSkin",
+                        "usr": "s:16EitriCodeScanner0bC4SkinO"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16EitriCodeScanner0bC10SkinConfigV4codeAA0bcD0OSgvg",
+                "mangledName": "$s16EitriCodeScanner0bC10SkinConfigV4codeAA0bcD0OSgvg",
+                "moduleName": "EitriCodeScanner",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "laserAnimation",
+            "printedName": "laserAnimation",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "EitriCodeScanner.LaserAnimation?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "LaserAnimation",
+                    "printedName": "EitriCodeScanner.LaserAnimation",
+                    "usr": "s:16EitriCodeScanner14LaserAnimationV"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:16EitriCodeScanner0bC10SkinConfigV14laserAnimationAA05LaserG0VSgvp",
+            "mangledName": "$s16EitriCodeScanner0bC10SkinConfigV14laserAnimationAA05LaserG0VSgvp",
+            "moduleName": "EitriCodeScanner",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "EitriCodeScanner.LaserAnimation?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "LaserAnimation",
+                        "printedName": "EitriCodeScanner.LaserAnimation",
+                        "usr": "s:16EitriCodeScanner14LaserAnimationV"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16EitriCodeScanner0bC10SkinConfigV14laserAnimationAA05LaserG0VSgvg",
+                "mangledName": "$s16EitriCodeScanner0bC10SkinConfigV14laserAnimationAA05LaserG0VSgvg",
+                "moduleName": "EitriCodeScanner",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(data:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "CodeScannerSkinConfig",
+                "printedName": "EitriCodeScanner.CodeScannerSkinConfig",
+                "usr": "s:16EitriCodeScanner0bC10SkinConfigV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Dictionary",
+                "printedName": "[Swift.String : Any]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProtocolComposition",
+                    "printedName": "Any"
+                  }
+                ],
+                "usr": "s:SD"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:16EitriCodeScanner0bC10SkinConfigV4dataACSDySSypG_tcfc",
+            "mangledName": "$s16EitriCodeScanner0bC10SkinConfigV4dataACSDySSypG_tcfc",
+            "moduleName": "EitriCodeScanner",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:16EitriCodeScanner0bC10SkinConfigV",
+        "mangledName": "$s16EitriCodeScanner0bC10SkinConfigV",
+        "moduleName": "EitriCodeScanner",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "CodeScannerLayout",
+        "printedName": "CodeScannerLayout",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "skin",
+            "printedName": "skin",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "EitriCodeScanner.CodeScannerSkinConfig?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CodeScannerSkinConfig",
+                    "printedName": "EitriCodeScanner.CodeScannerSkinConfig",
+                    "usr": "s:16EitriCodeScanner0bC10SkinConfigV"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:16EitriCodeScanner0bC6LayoutV4skinAA0bC10SkinConfigVSgvp",
+            "mangledName": "$s16EitriCodeScanner0bC6LayoutV4skinAA0bC10SkinConfigVSgvp",
+            "moduleName": "EitriCodeScanner",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "EitriCodeScanner.CodeScannerSkinConfig?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CodeScannerSkinConfig",
+                        "printedName": "EitriCodeScanner.CodeScannerSkinConfig",
+                        "usr": "s:16EitriCodeScanner0bC10SkinConfigV"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16EitriCodeScanner0bC6LayoutV4skinAA0bC10SkinConfigVSgvg",
+                "mangledName": "$s16EitriCodeScanner0bC6LayoutV4skinAA0bC10SkinConfigVSgvg",
+                "moduleName": "EitriCodeScanner",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "i18n",
+            "printedName": "i18n",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "EitriCodeScanner.CodeScannerI18n?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CodeScannerI18n",
+                    "printedName": "EitriCodeScanner.CodeScannerI18n",
+                    "usr": "s:16EitriCodeScanner0bC4I18nV"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:16EitriCodeScanner0bC6LayoutV4i18nAA0bC4I18nVSgvp",
+            "mangledName": "$s16EitriCodeScanner0bC6LayoutV4i18nAA0bC4I18nVSgvp",
+            "moduleName": "EitriCodeScanner",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "EitriCodeScanner.CodeScannerI18n?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CodeScannerI18n",
+                        "printedName": "EitriCodeScanner.CodeScannerI18n",
+                        "usr": "s:16EitriCodeScanner0bC4I18nV"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16EitriCodeScanner0bC6LayoutV4i18nAA0bC4I18nVSgvg",
+                "mangledName": "$s16EitriCodeScanner0bC6LayoutV4i18nAA0bC4I18nVSgvg",
+                "moduleName": "EitriCodeScanner",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "buttons",
+            "printedName": "buttons",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "[EitriCodeScanner.CodeScannerButton]?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[EitriCodeScanner.CodeScannerButton]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CodeScannerButton",
+                        "printedName": "EitriCodeScanner.CodeScannerButton",
+                        "usr": "s:16EitriCodeScanner0bC6ButtonO"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:16EitriCodeScanner0bC6LayoutV7buttonsSayAA0bC6ButtonOGSgvp",
+            "mangledName": "$s16EitriCodeScanner0bC6LayoutV7buttonsSayAA0bC6ButtonOGSgvp",
+            "moduleName": "EitriCodeScanner",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "[EitriCodeScanner.CodeScannerButton]?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Array",
+                        "printedName": "[EitriCodeScanner.CodeScannerButton]",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "CodeScannerButton",
+                            "printedName": "EitriCodeScanner.CodeScannerButton",
+                            "usr": "s:16EitriCodeScanner0bC6ButtonO"
+                          }
+                        ],
+                        "usr": "s:Sa"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16EitriCodeScanner0bC6LayoutV7buttonsSayAA0bC6ButtonOGSgvg",
+                "mangledName": "$s16EitriCodeScanner0bC6LayoutV7buttonsSayAA0bC6ButtonOGSgvg",
+                "moduleName": "EitriCodeScanner",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(data:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "CodeScannerLayout",
+                "printedName": "EitriCodeScanner.CodeScannerLayout",
+                "usr": "s:16EitriCodeScanner0bC6LayoutV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Dictionary",
+                "printedName": "[Swift.String : Any]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProtocolComposition",
+                    "printedName": "Any"
+                  }
+                ],
+                "usr": "s:SD"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:16EitriCodeScanner0bC6LayoutV4dataACSDySSypG_tcfc",
+            "mangledName": "$s16EitriCodeScanner0bC6LayoutV4dataACSDySSypG_tcfc",
+            "moduleName": "EitriCodeScanner",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:16EitriCodeScanner0bC6LayoutV",
+        "mangledName": "$s16EitriCodeScanner0bC6LayoutV",
+        "moduleName": "EitriCodeScanner",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "CodeScannerI18n",
+        "printedName": "CodeScannerI18n",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "title",
+            "printedName": "title",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:16EitriCodeScanner0bC4I18nV5titleSSSgvp",
+            "mangledName": "$s16EitriCodeScanner0bC4I18nV5titleSSSgvp",
+            "moduleName": "EitriCodeScanner",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16EitriCodeScanner0bC4I18nV5titleSSSgvg",
+                "mangledName": "$s16EitriCodeScanner0bC4I18nV5titleSSSgvg",
+                "moduleName": "EitriCodeScanner",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "description",
+            "printedName": "description",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:16EitriCodeScanner0bC4I18nV11descriptionSSSgvp",
+            "mangledName": "$s16EitriCodeScanner0bC4I18nV11descriptionSSSgvp",
+            "moduleName": "EitriCodeScanner",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16EitriCodeScanner0bC4I18nV11descriptionSSSgvg",
+                "mangledName": "$s16EitriCodeScanner0bC4I18nV11descriptionSSSgvg",
+                "moduleName": "EitriCodeScanner",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "manualInput",
+            "printedName": "manualInput",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:16EitriCodeScanner0bC4I18nV11manualInputSSSgvp",
+            "mangledName": "$s16EitriCodeScanner0bC4I18nV11manualInputSSSgvp",
+            "moduleName": "EitriCodeScanner",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16EitriCodeScanner0bC4I18nV11manualInputSSSgvg",
+                "mangledName": "$s16EitriCodeScanner0bC4I18nV11manualInputSSSgvg",
+                "moduleName": "EitriCodeScanner",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "torch",
+            "printedName": "torch",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:16EitriCodeScanner0bC4I18nV5torchSSSgvp",
+            "mangledName": "$s16EitriCodeScanner0bC4I18nV5torchSSSgvp",
+            "moduleName": "EitriCodeScanner",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16EitriCodeScanner0bC4I18nV5torchSSSgvg",
+                "mangledName": "$s16EitriCodeScanner0bC4I18nV5torchSSSgvg",
+                "moduleName": "EitriCodeScanner",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(data:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "CodeScannerI18n",
+                "printedName": "EitriCodeScanner.CodeScannerI18n",
+                "usr": "s:16EitriCodeScanner0bC4I18nV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Dictionary",
+                "printedName": "[Swift.String : Any]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProtocolComposition",
+                    "printedName": "Any"
+                  }
+                ],
+                "usr": "s:SD"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:16EitriCodeScanner0bC4I18nV4dataACSDySSypG_tcfc",
+            "mangledName": "$s16EitriCodeScanner0bC4I18nV4dataACSDySSypG_tcfc",
+            "moduleName": "EitriCodeScanner",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:16EitriCodeScanner0bC4I18nV",
+        "mangledName": "$s16EitriCodeScanner0bC4I18nV",
+        "moduleName": "EitriCodeScanner",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "EitriCodeScanner"
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "EitriCodeScanner"
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "EitriCodeScanner"
+      },
+      {
+        "kind": "Import",
+        "name": "AVFoundation",
+        "printedName": "AVFoundation",
+        "declKind": "Import",
+        "moduleName": "EitriCodeScanner"
+      },
+      {
+        "kind": "Import",
+        "name": "CodeScanner",
+        "printedName": "CodeScanner",
+        "declKind": "Import",
+        "moduleName": "EitriCodeScanner",
+        "declAttributes": [
+          "AccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "EitriCodeScanner"
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "EitriCodeScanner"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "EitriCodeScanner"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "EitriCodeScanner"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "ThemeUtils",
+        "printedName": "ThemeUtils",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "parseHexColor",
+            "printedName": "parseHexColor(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "UIColor",
+                "printedName": "UIKit.UIColor",
+                "usr": "c:objc(cs)UIColor"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:16EitriCodeScanner10ThemeUtilsV13parseHexColorySo7UIColorCSSFZ",
+            "mangledName": "$s16EitriCodeScanner10ThemeUtilsV13parseHexColorySo7UIColorCSSFZ",
+            "moduleName": "EitriCodeScanner",
+            "static": true,
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:16EitriCodeScanner10ThemeUtilsV",
+        "mangledName": "$s16EitriCodeScanner10ThemeUtilsV",
+        "moduleName": "EitriCodeScanner",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "EitriCodeScanner"
+      },
+      {
+        "kind": "Import",
+        "name": "EitriContracts",
+        "printedName": "EitriContracts",
+        "declKind": "Import",
+        "moduleName": "EitriCodeScanner"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "EitriCodeScanner"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "CodeScannerModuleError",
+        "printedName": "CodeScannerModuleError",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "invalidPayload",
+            "printedName": "invalidPayload",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(EitriCodeScanner.CodeScannerModuleError.Type) -> EitriCodeScanner.CodeScannerModuleError",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CodeScannerModuleError",
+                    "printedName": "EitriCodeScanner.CodeScannerModuleError",
+                    "usr": "s:16EitriCodeScanner0bC11ModuleErrorO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "EitriCodeScanner.CodeScannerModuleError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CodeScannerModuleError",
+                        "printedName": "EitriCodeScanner.CodeScannerModuleError",
+                        "usr": "s:16EitriCodeScanner0bC11ModuleErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:16EitriCodeScanner0bC11ModuleErrorO14invalidPayloadyA2CmF",
+            "mangledName": "$s16EitriCodeScanner0bC11ModuleErrorO14invalidPayloadyA2CmF",
+            "moduleName": "EitriCodeScanner"
+          },
+          {
+            "kind": "Var",
+            "name": "topViewControllerNotFound",
+            "printedName": "topViewControllerNotFound",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(EitriCodeScanner.CodeScannerModuleError.Type) -> EitriCodeScanner.CodeScannerModuleError",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CodeScannerModuleError",
+                    "printedName": "EitriCodeScanner.CodeScannerModuleError",
+                    "usr": "s:16EitriCodeScanner0bC11ModuleErrorO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "EitriCodeScanner.CodeScannerModuleError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CodeScannerModuleError",
+                        "printedName": "EitriCodeScanner.CodeScannerModuleError",
+                        "usr": "s:16EitriCodeScanner0bC11ModuleErrorO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:16EitriCodeScanner0bC11ModuleErrorO25topViewControllerNotFoundyA2CmF",
+            "mangledName": "$s16EitriCodeScanner0bC11ModuleErrorO25topViewControllerNotFoundyA2CmF",
+            "moduleName": "EitriCodeScanner"
+          },
+          {
+            "kind": "Function",
+            "name": "==",
+            "printedName": "==(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CodeScannerModuleError",
+                "printedName": "EitriCodeScanner.CodeScannerModuleError",
+                "usr": "s:16EitriCodeScanner0bC11ModuleErrorO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CodeScannerModuleError",
+                "printedName": "EitriCodeScanner.CodeScannerModuleError",
+                "usr": "s:16EitriCodeScanner0bC11ModuleErrorO"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:16EitriCodeScanner0bC11ModuleErrorO2eeoiySbAC_ACtFZ",
+            "mangledName": "$s16EitriCodeScanner0bC11ModuleErrorO2eeoiySbAC_ACtFZ",
+            "moduleName": "EitriCodeScanner",
+            "static": true,
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Var",
+            "name": "hashValue",
+            "printedName": "hashValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:16EitriCodeScanner0bC11ModuleErrorO9hashValueSivp",
+            "mangledName": "$s16EitriCodeScanner0bC11ModuleErrorO9hashValueSivp",
+            "moduleName": "EitriCodeScanner",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:16EitriCodeScanner0bC11ModuleErrorO9hashValueSivg",
+                "mangledName": "$s16EitriCodeScanner0bC11ModuleErrorO9hashValueSivg",
+                "moduleName": "EitriCodeScanner",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "hash",
+            "printedName": "hash(into:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Hasher",
+                "printedName": "Swift.Hasher",
+                "paramValueOwnership": "InOut",
+                "usr": "s:s6HasherV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:16EitriCodeScanner0bC11ModuleErrorO4hash4intoys6HasherVz_tF",
+            "mangledName": "$s16EitriCodeScanner0bC11ModuleErrorO4hash4intoys6HasherVz_tF",
+            "moduleName": "EitriCodeScanner",
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:16EitriCodeScanner0bC11ModuleErrorO",
+        "mangledName": "$s16EitriCodeScanner0bC11ModuleErrorO",
+        "moduleName": "EitriCodeScanner",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Error",
+            "printedName": "Error",
+            "usr": "s:s5ErrorP",
+            "mangledName": "$ss5ErrorP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "CodeScannerModule",
+        "printedName": "CodeScannerModule",
+        "children": [
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "CodeScannerModule",
+                "printedName": "EitriCodeScanner.CodeScannerModule",
+                "usr": "s:16EitriCodeScanner0bC6ModuleC"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:16EitriCodeScanner0bC6ModuleCACycfc",
+            "mangledName": "$s16EitriCodeScanner0bC6ModuleCACycfc",
+            "moduleName": "EitriCodeScanner",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "version",
+            "printedName": "version()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ModuleVersion",
+                "printedName": "EitriContracts.ModuleVersion",
+                "usr": "s:14EitriContracts13ModuleVersionV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:16EitriCodeScanner0bC6ModuleC7version0A9Contracts0D7VersionVyF",
+            "mangledName": "$s16EitriCodeScanner0bC6ModuleC7version0A9Contracts0D7VersionVyF",
+            "moduleName": "EitriCodeScanner",
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "namespace",
+            "printedName": "namespace()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:16EitriCodeScanner0bC6ModuleC9namespaceSSyF",
+            "mangledName": "$s16EitriCodeScanner0bC6ModuleC9namespaceSSyF",
+            "moduleName": "EitriCodeScanner",
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "start",
+            "printedName": "start(contextProvider:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "EitriContextProvider",
+                "printedName": "any EitriContracts.EitriContextProvider",
+                "usr": "s:14EitriContracts0A15ContextProviderP"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:16EitriCodeScanner0bC6ModuleC5start15contextProvidery0A9Contracts0a7ContextG0_p_tKF",
+            "mangledName": "$s16EitriCodeScanner0bC6ModuleC5start15contextProvidery0A9Contracts0a7ContextG0_p_tKF",
+            "moduleName": "EitriCodeScanner",
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:16EitriCodeScanner0bC6ModuleC",
+        "mangledName": "$s16EitriCodeScanner0bC6ModuleC",
+        "moduleName": "EitriCodeScanner",
+        "declAttributes": [
+          "Final",
+          "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "EitriModule",
+            "printedName": "EitriModule",
+            "usr": "s:14EitriContracts0A6ModuleP",
+            "mangledName": "$s14EitriContracts0A6ModuleP"
+          }
+        ]
+      }
+    ],
+    "json_format_version": 8
+  },
+  "ConstValues": [
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/Services\/CodeScannerService.swift",
+      "kind": "StringLiteral",
+      "offset": 272,
+      "length": 9,
+      "value": "\"qr_code\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/Services\/CodeScannerService.swift",
+      "kind": "StringLiteral",
+      "offset": 296,
+      "length": 7,
+      "value": "\"aztec\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/Services\/CodeScannerService.swift",
+      "kind": "StringLiteral",
+      "offset": 321,
+      "length": 13,
+      "value": "\"data_matrix\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/Services\/CodeScannerService.swift",
+      "kind": "StringLiteral",
+      "offset": 357,
+      "length": 8,
+      "value": "\"pdf417\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/Services\/CodeScannerService.swift",
+      "kind": "StringLiteral",
+      "offset": 384,
+      "length": 8,
+      "value": "\"ean_13\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/Services\/CodeScannerService.swift",
+      "kind": "StringLiteral",
+      "offset": 410,
+      "length": 10,
+      "value": "\"code_128\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/Services\/CodeScannerService.swift",
+      "kind": "BooleanLiteral",
+      "offset": 615,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/Services\/Models.swift",
+      "kind": "StringLiteral",
+      "offset": 69,
+      "length": 9,
+      "value": "\"qr_code\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/Services\/Models.swift",
+      "kind": "StringLiteral",
+      "offset": 93,
+      "length": 7,
+      "value": "\"aztec\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/Services\/Models.swift",
+      "kind": "StringLiteral",
+      "offset": 121,
+      "length": 13,
+      "value": "\"data_matrix\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/Services\/Models.swift",
+      "kind": "StringLiteral",
+      "offset": 150,
+      "length": 8,
+      "value": "\"pdf417\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/Services\/Models.swift",
+      "kind": "StringLiteral",
+      "offset": 176,
+      "length": 10,
+      "value": "\"code_128\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/Services\/Models.swift",
+      "kind": "StringLiteral",
+      "offset": 202,
+      "length": 8,
+      "value": "\"ean_13\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/Services\/Models.swift",
+      "kind": "StringLiteral",
+      "offset": 277,
+      "length": 18,
+      "value": "\"barcode_portrait\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/Services\/Models.swift",
+      "kind": "StringLiteral",
+      "offset": 322,
+      "length": 19,
+      "value": "\"barcode_landscape\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/Services\/Models.swift",
+      "kind": "StringLiteral",
+      "offset": 358,
+      "length": 9,
+      "value": "\"qr_code\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/Services\/Models.swift",
+      "kind": "StringLiteral",
+      "offset": 425,
+      "length": 7,
+      "value": "\"torch\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/Services\/Models.swift",
+      "kind": "StringLiteral",
+      "offset": 453,
+      "length": 13,
+      "value": "\"manualInput\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "FloatLiteral",
+      "offset": 412,
+      "length": 3,
+      "value": "0.8"
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "FloatLiteral",
+      "offset": 566,
+      "length": 3,
+      "value": "0.9"
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "FloatLiteral",
+      "offset": 719,
+      "length": 3,
+      "value": "3.0"
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "FloatLiteral",
+      "offset": 870,
+      "length": 3,
+      "value": "6.0"
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "FloatLiteral",
+      "offset": 1009,
+      "length": 3,
+      "value": "0.4"
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "FloatLiteral",
+      "offset": 1162,
+      "length": 3,
+      "value": "0.4"
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "FloatLiteral",
+      "offset": 1313,
+      "length": 3,
+      "value": "0.8"
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "FloatLiteral",
+      "offset": 1471,
+      "length": 4,
+      "value": "26.0"
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "FloatLiteral",
+      "offset": 1624,
+      "length": 4,
+      "value": "20.0"
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "FloatLiteral",
+      "offset": 1785,
+      "length": 4,
+      "value": "60.0"
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "FloatLiteral",
+      "offset": 1888,
+      "length": 4,
+      "value": "0.70"
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2018,
+      "length": 2,
+      "value": "90"
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "StringLiteral",
+      "offset": 9164,
+      "length": 25,
+      "value": "\"barcode-force-landscape\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "StringLiteral",
+      "offset": 9282,
+      "length": 6,
+      "value": "\"skin\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "StringLiteral",
+      "offset": 9308,
+      "length": 6,
+      "value": "\"code\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "StringLiteral",
+      "offset": 9316,
+      "length": 19,
+      "value": "\"barcode_landscape\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "StringLiteral",
+      "offset": 9353,
+      "length": 16,
+      "value": "\"laserAnimation\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "StringLiteral",
+      "offset": 9393,
+      "length": 9,
+      "value": "\"enabled\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "BooleanLiteral",
+      "offset": 9404,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "StringLiteral",
+      "offset": 9430,
+      "length": 7,
+      "value": "\"color\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "StringLiteral",
+      "offset": 9439,
+      "length": 9,
+      "value": "\"#ff0000\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "StringLiteral",
+      "offset": 9495,
+      "length": 6,
+      "value": "\"i18n\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "Dictionary",
+      "offset": 9503,
+      "length": 206,
+      "value": "[(\"title\", \"Scan Barcode\"), (\"description\", \"Position the barcode within the frame\"), (\"torch\", \"Flash\"), (\"manualInput\", \"Enter Code\")]"
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "StringLiteral",
+      "offset": 9723,
+      "length": 9,
+      "value": "\"buttons\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "Array",
+      "offset": 9734,
+      "length": 24,
+      "value": "[\"torch\", \"manualInput\"]"
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "BooleanLiteral",
+      "offset": 9795,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "StringLiteral",
+      "offset": 9825,
+      "length": 14,
+      "value": "\"Back pressed\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "StringLiteral",
+      "offset": 9869,
+      "length": 15,
+      "value": "\"Torch toggled\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "StringLiteral",
+      "offset": 9915,
+      "length": 22,
+      "value": "\"Manual input pressed\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "StringLiteral",
+      "offset": 9960,
+      "length": 18,
+      "value": "\"barcode_portrait\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "StringLiteral",
+      "offset": 10071,
+      "length": 6,
+      "value": "\"skin\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "StringLiteral",
+      "offset": 10097,
+      "length": 6,
+      "value": "\"code\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "StringLiteral",
+      "offset": 10105,
+      "length": 18,
+      "value": "\"barcode_portrait\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "StringLiteral",
+      "offset": 10141,
+      "length": 16,
+      "value": "\"laserAnimation\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "StringLiteral",
+      "offset": 10181,
+      "length": 9,
+      "value": "\"enabled\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "BooleanLiteral",
+      "offset": 10192,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "StringLiteral",
+      "offset": 10218,
+      "length": 7,
+      "value": "\"color\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "StringLiteral",
+      "offset": 10227,
+      "length": 9,
+      "value": "\"#ff0000\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "StringLiteral",
+      "offset": 10283,
+      "length": 6,
+      "value": "\"i18n\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "Dictionary",
+      "offset": 10291,
+      "length": 206,
+      "value": "[(\"title\", \"Scan Barcode\"), (\"description\", \"Position the barcode within the frame\"), (\"torch\", \"Flash\"), (\"manualInput\", \"Enter Code\")]"
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "StringLiteral",
+      "offset": 10511,
+      "length": 9,
+      "value": "\"buttons\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "Array",
+      "offset": 10522,
+      "length": 24,
+      "value": "[\"torch\", \"manualInput\"]"
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "BooleanLiteral",
+      "offset": 10583,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "StringLiteral",
+      "offset": 10614,
+      "length": 14,
+      "value": "\"Back pressed\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "StringLiteral",
+      "offset": 10658,
+      "length": 15,
+      "value": "\"Torch toggled\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "StringLiteral",
+      "offset": 10704,
+      "length": 22,
+      "value": "\"Manual input pressed\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "StringLiteral",
+      "offset": 10749,
+      "length": 16,
+      "value": "\"barcode-qrcode\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "StringLiteral",
+      "offset": 10858,
+      "length": 6,
+      "value": "\"skin\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "StringLiteral",
+      "offset": 10884,
+      "length": 6,
+      "value": "\"code\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "StringLiteral",
+      "offset": 10892,
+      "length": 9,
+      "value": "\"qr_code\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "StringLiteral",
+      "offset": 10919,
+      "length": 16,
+      "value": "\"laserAnimation\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "StringLiteral",
+      "offset": 10959,
+      "length": 9,
+      "value": "\"enabled\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "BooleanLiteral",
+      "offset": 10970,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "StringLiteral",
+      "offset": 10996,
+      "length": 7,
+      "value": "\"color\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "StringLiteral",
+      "offset": 11005,
+      "length": 9,
+      "value": "\"#ff0000\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "StringLiteral",
+      "offset": 11061,
+      "length": 6,
+      "value": "\"i18n\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "Dictionary",
+      "offset": 11069,
+      "length": 206,
+      "value": "[(\"title\", \"Scan Barcode\"), (\"description\", \"Position the barcode within the frame\"), (\"torch\", \"Flash\"), (\"manualInput\", \"Enter Code\")]"
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "StringLiteral",
+      "offset": 11289,
+      "length": 9,
+      "value": "\"buttons\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "Array",
+      "offset": 11300,
+      "length": 24,
+      "value": "[\"torch\", \"manualInput\"]"
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "BooleanLiteral",
+      "offset": 11361,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "StringLiteral",
+      "offset": 11392,
+      "length": 14,
+      "value": "\"Back pressed\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "StringLiteral",
+      "offset": 11436,
+      "length": 15,
+      "value": "\"Torch toggled\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "StringLiteral",
+      "offset": 11482,
+      "length": 22,
+      "value": "\"Manual input pressed\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "StringLiteral",
+      "offset": 11526,
+      "length": 19,
+      "value": "\"barcode_landscape\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "StringLiteral",
+      "offset": 11638,
+      "length": 6,
+      "value": "\"skin\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "StringLiteral",
+      "offset": 11664,
+      "length": 6,
+      "value": "\"code\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "StringLiteral",
+      "offset": 11672,
+      "length": 19,
+      "value": "\"barcode_landscape\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "StringLiteral",
+      "offset": 11709,
+      "length": 16,
+      "value": "\"laserAnimation\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "StringLiteral",
+      "offset": 11749,
+      "length": 9,
+      "value": "\"enabled\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "BooleanLiteral",
+      "offset": 11760,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "StringLiteral",
+      "offset": 11786,
+      "length": 7,
+      "value": "\"color\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "StringLiteral",
+      "offset": 11795,
+      "length": 9,
+      "value": "\"#ff0000\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "StringLiteral",
+      "offset": 11851,
+      "length": 6,
+      "value": "\"i18n\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "Dictionary",
+      "offset": 11859,
+      "length": 206,
+      "value": "[(\"title\", \"Scan Barcode\"), (\"description\", \"Position the barcode within the frame\"), (\"torch\", \"Flash\"), (\"manualInput\", \"Enter Code\")]"
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "StringLiteral",
+      "offset": 12079,
+      "length": 9,
+      "value": "\"buttons\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "Array",
+      "offset": 12090,
+      "length": 24,
+      "value": "[\"torch\", \"manualInput\"]"
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "BooleanLiteral",
+      "offset": 12151,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "StringLiteral",
+      "offset": 12182,
+      "length": 14,
+      "value": "\"Back pressed\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "StringLiteral",
+      "offset": 12226,
+      "length": 15,
+      "value": "\"Torch toggled\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "kind": "StringLiteral",
+      "offset": 12272,
+      "length": 22,
+      "value": "\"Manual input pressed\""
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/LaserAnimationView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 146,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/LaserAnimationView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 308,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/LaserAnimationView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 410,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/LaserAnimationView.swift",
+      "kind": "FloatLiteral",
+      "offset": 571,
+      "length": 5,
+      "value": "0.012"
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/LaserAnimationView.swift",
+      "kind": "FloatLiteral",
+      "offset": 1708,
+      "length": 4,
+      "value": "0.30"
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/LaserAnimationView.swift",
+      "kind": "FloatLiteral",
+      "offset": 1808,
+      "length": 3,
+      "value": "0.0"
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/LaserAnimationView.swift",
+      "kind": "FloatLiteral",
+      "offset": 1902,
+      "length": 3,
+      "value": "1.0"
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/ScannerMainView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 341,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/Utils\/OverlayUtils.swift",
+      "kind": "IntegerLiteral",
+      "offset": 129,
+      "length": 2,
+      "value": "14"
+    }
+  ]
+}

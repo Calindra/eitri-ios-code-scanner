@@ -1,0 +1,23 @@
+{
+  "pins" : [
+    {
+      "identity" : "codescanner",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/twostraws/CodeScanner.git",
+      "state" : {
+        "revision" : "9fa582f4b36c69c2a55bff5fb3377eb170ae273c",
+        "version" : "2.5.1"
+      }
+    },
+    {
+      "identity" : "eitri-ios-contracts",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Calindra/eitri-ios-contracts",
+      "state" : {
+        "revision" : "d4d1e9688b4c6dc8b402cc678ef39f8a54efa8fd",
+        "version" : "3.0.0"
+      }
+    }
+  ],
+  "version" : 2
+}
