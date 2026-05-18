@@ -367,17 +367,17 @@
           },
           {
             "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Equatable",
             "printedName": "Equatable",
             "usr": "s:SQ",
             "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
           },
           {
             "kind": "Conformance",
@@ -617,17 +617,17 @@
           },
           {
             "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Equatable",
             "printedName": "Equatable",
             "usr": "s:SQ",
             "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
           },
           {
             "kind": "Conformance",
@@ -830,17 +830,17 @@
           },
           {
             "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Equatable",
             "printedName": "Equatable",
             "usr": "s:SQ",
             "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
           },
           {
             "kind": "Conformance",
@@ -2341,17 +2341,17 @@
           },
           {
             "kind": "Conformance",
-            "name": "Escapable",
-            "printedName": "Escapable",
-            "usr": "s:s9EscapableP",
-            "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
             "name": "Equatable",
             "printedName": "Equatable",
             "usr": "s:SQ",
             "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
           },
           {
             "kind": "Conformance",
@@ -2493,6 +2493,13 @@
         "conformances": [
           {
             "kind": "Conformance",
+            "name": "EitriModule",
+            "printedName": "EitriModule",
+            "usr": "s:14EitriContracts0A6ModuleP",
+            "mangledName": "$s14EitriContracts0A6ModuleP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Copyable",
             "printedName": "Copyable",
             "usr": "s:s8CopyableP",
@@ -2504,13 +2511,6 @@
             "printedName": "Escapable",
             "usr": "s:s9EscapableP",
             "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "EitriModule",
-            "printedName": "EitriModule",
-            "usr": "s:14EitriContracts0A6ModuleP",
-            "mangledName": "$s14EitriContracts0A6ModuleP"
           }
         ]
       }
@@ -2519,749 +2519,749 @@
   },
   "ConstValues": [
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/Services\/CodeScannerService.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/Services\/CodeScannerService.swift",
       "kind": "StringLiteral",
       "offset": 272,
       "length": 9,
       "value": "\"qr_code\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/Services\/CodeScannerService.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/Services\/CodeScannerService.swift",
       "kind": "StringLiteral",
       "offset": 296,
       "length": 7,
       "value": "\"aztec\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/Services\/CodeScannerService.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/Services\/CodeScannerService.swift",
       "kind": "StringLiteral",
       "offset": 321,
       "length": 13,
       "value": "\"data_matrix\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/Services\/CodeScannerService.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/Services\/CodeScannerService.swift",
       "kind": "StringLiteral",
       "offset": 357,
       "length": 8,
       "value": "\"pdf417\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/Services\/CodeScannerService.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/Services\/CodeScannerService.swift",
       "kind": "StringLiteral",
       "offset": 384,
       "length": 8,
       "value": "\"ean_13\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/Services\/CodeScannerService.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/Services\/CodeScannerService.swift",
       "kind": "StringLiteral",
       "offset": 410,
       "length": 10,
       "value": "\"code_128\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/Services\/CodeScannerService.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/Services\/CodeScannerService.swift",
       "kind": "BooleanLiteral",
       "offset": 615,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/Services\/Models.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/Services\/Models.swift",
       "kind": "StringLiteral",
       "offset": 69,
       "length": 9,
       "value": "\"qr_code\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/Services\/Models.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/Services\/Models.swift",
       "kind": "StringLiteral",
       "offset": 93,
       "length": 7,
       "value": "\"aztec\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/Services\/Models.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/Services\/Models.swift",
       "kind": "StringLiteral",
       "offset": 121,
       "length": 13,
       "value": "\"data_matrix\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/Services\/Models.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/Services\/Models.swift",
       "kind": "StringLiteral",
       "offset": 150,
       "length": 8,
       "value": "\"pdf417\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/Services\/Models.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/Services\/Models.swift",
       "kind": "StringLiteral",
       "offset": 176,
       "length": 10,
       "value": "\"code_128\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/Services\/Models.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/Services\/Models.swift",
       "kind": "StringLiteral",
       "offset": 202,
       "length": 8,
       "value": "\"ean_13\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/Services\/Models.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/Services\/Models.swift",
       "kind": "StringLiteral",
       "offset": 277,
       "length": 18,
       "value": "\"barcode_portrait\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/Services\/Models.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/Services\/Models.swift",
       "kind": "StringLiteral",
       "offset": 322,
       "length": 19,
       "value": "\"barcode_landscape\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/Services\/Models.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/Services\/Models.swift",
       "kind": "StringLiteral",
       "offset": 358,
       "length": 9,
       "value": "\"qr_code\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/Services\/Models.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/Services\/Models.swift",
       "kind": "StringLiteral",
       "offset": 425,
       "length": 7,
       "value": "\"torch\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/Services\/Models.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/Services\/Models.swift",
       "kind": "StringLiteral",
       "offset": 453,
       "length": 13,
       "value": "\"manualInput\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "FloatLiteral",
       "offset": 412,
       "length": 3,
       "value": "0.8"
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "FloatLiteral",
       "offset": 566,
       "length": 3,
       "value": "0.9"
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "FloatLiteral",
       "offset": 719,
       "length": 3,
       "value": "3.0"
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "FloatLiteral",
       "offset": 870,
       "length": 3,
       "value": "6.0"
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "FloatLiteral",
       "offset": 1009,
       "length": 3,
       "value": "0.4"
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "FloatLiteral",
       "offset": 1162,
       "length": 3,
       "value": "0.4"
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "FloatLiteral",
       "offset": 1313,
       "length": 3,
       "value": "0.8"
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "FloatLiteral",
       "offset": 1471,
       "length": 4,
       "value": "26.0"
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "FloatLiteral",
       "offset": 1624,
       "length": 4,
       "value": "20.0"
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "FloatLiteral",
       "offset": 1785,
       "length": 4,
       "value": "60.0"
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "FloatLiteral",
       "offset": 1888,
       "length": 4,
       "value": "0.70"
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "IntegerLiteral",
       "offset": 2018,
       "length": 2,
       "value": "90"
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "StringLiteral",
       "offset": 9164,
       "length": 25,
       "value": "\"barcode-force-landscape\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "StringLiteral",
       "offset": 9282,
       "length": 6,
       "value": "\"skin\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "StringLiteral",
       "offset": 9308,
       "length": 6,
       "value": "\"code\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "StringLiteral",
       "offset": 9316,
       "length": 19,
       "value": "\"barcode_landscape\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "StringLiteral",
       "offset": 9353,
       "length": 16,
       "value": "\"laserAnimation\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "StringLiteral",
       "offset": 9393,
       "length": 9,
       "value": "\"enabled\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "BooleanLiteral",
       "offset": 9404,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "StringLiteral",
       "offset": 9430,
       "length": 7,
       "value": "\"color\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "StringLiteral",
       "offset": 9439,
       "length": 9,
       "value": "\"#ff0000\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "StringLiteral",
       "offset": 9495,
       "length": 6,
       "value": "\"i18n\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "Dictionary",
       "offset": 9503,
       "length": 206,
       "value": "[(\"title\", \"Scan Barcode\"), (\"description\", \"Position the barcode within the frame\"), (\"torch\", \"Flash\"), (\"manualInput\", \"Enter Code\")]"
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "StringLiteral",
       "offset": 9723,
       "length": 9,
       "value": "\"buttons\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "Array",
       "offset": 9734,
       "length": 24,
       "value": "[\"torch\", \"manualInput\"]"
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "BooleanLiteral",
       "offset": 9795,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "StringLiteral",
       "offset": 9825,
       "length": 14,
       "value": "\"Back pressed\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "StringLiteral",
       "offset": 9869,
       "length": 15,
       "value": "\"Torch toggled\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "StringLiteral",
       "offset": 9915,
       "length": 22,
       "value": "\"Manual input pressed\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "StringLiteral",
       "offset": 9960,
       "length": 18,
       "value": "\"barcode_portrait\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "StringLiteral",
       "offset": 10071,
       "length": 6,
       "value": "\"skin\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "StringLiteral",
       "offset": 10097,
       "length": 6,
       "value": "\"code\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "StringLiteral",
       "offset": 10105,
       "length": 18,
       "value": "\"barcode_portrait\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "StringLiteral",
       "offset": 10141,
       "length": 16,
       "value": "\"laserAnimation\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "StringLiteral",
       "offset": 10181,
       "length": 9,
       "value": "\"enabled\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "BooleanLiteral",
       "offset": 10192,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "StringLiteral",
       "offset": 10218,
       "length": 7,
       "value": "\"color\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "StringLiteral",
       "offset": 10227,
       "length": 9,
       "value": "\"#ff0000\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "StringLiteral",
       "offset": 10283,
       "length": 6,
       "value": "\"i18n\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "Dictionary",
       "offset": 10291,
       "length": 206,
       "value": "[(\"title\", \"Scan Barcode\"), (\"description\", \"Position the barcode within the frame\"), (\"torch\", \"Flash\"), (\"manualInput\", \"Enter Code\")]"
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "StringLiteral",
       "offset": 10511,
       "length": 9,
       "value": "\"buttons\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "Array",
       "offset": 10522,
       "length": 24,
       "value": "[\"torch\", \"manualInput\"]"
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "BooleanLiteral",
       "offset": 10583,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "StringLiteral",
       "offset": 10614,
       "length": 14,
       "value": "\"Back pressed\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "StringLiteral",
       "offset": 10658,
       "length": 15,
       "value": "\"Torch toggled\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "StringLiteral",
       "offset": 10704,
       "length": 22,
       "value": "\"Manual input pressed\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "StringLiteral",
       "offset": 10749,
       "length": 16,
       "value": "\"barcode-qrcode\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "StringLiteral",
       "offset": 10858,
       "length": 6,
       "value": "\"skin\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "StringLiteral",
       "offset": 10884,
       "length": 6,
       "value": "\"code\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "StringLiteral",
       "offset": 10892,
       "length": 9,
       "value": "\"qr_code\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "StringLiteral",
       "offset": 10919,
       "length": 16,
       "value": "\"laserAnimation\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "StringLiteral",
       "offset": 10959,
       "length": 9,
       "value": "\"enabled\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "BooleanLiteral",
       "offset": 10970,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "StringLiteral",
       "offset": 10996,
       "length": 7,
       "value": "\"color\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "StringLiteral",
       "offset": 11005,
       "length": 9,
       "value": "\"#ff0000\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "StringLiteral",
       "offset": 11061,
       "length": 6,
       "value": "\"i18n\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "Dictionary",
       "offset": 11069,
       "length": 206,
       "value": "[(\"title\", \"Scan Barcode\"), (\"description\", \"Position the barcode within the frame\"), (\"torch\", \"Flash\"), (\"manualInput\", \"Enter Code\")]"
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "StringLiteral",
       "offset": 11289,
       "length": 9,
       "value": "\"buttons\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "Array",
       "offset": 11300,
       "length": 24,
       "value": "[\"torch\", \"manualInput\"]"
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "BooleanLiteral",
       "offset": 11361,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "StringLiteral",
       "offset": 11392,
       "length": 14,
       "value": "\"Back pressed\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "StringLiteral",
       "offset": 11436,
       "length": 15,
       "value": "\"Torch toggled\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "StringLiteral",
       "offset": 11482,
       "length": 22,
       "value": "\"Manual input pressed\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "StringLiteral",
       "offset": 11526,
       "length": 19,
       "value": "\"barcode_landscape\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "StringLiteral",
       "offset": 11638,
       "length": 6,
       "value": "\"skin\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "StringLiteral",
       "offset": 11664,
       "length": 6,
       "value": "\"code\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "StringLiteral",
       "offset": 11672,
       "length": 19,
       "value": "\"barcode_landscape\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "StringLiteral",
       "offset": 11709,
       "length": 16,
       "value": "\"laserAnimation\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "StringLiteral",
       "offset": 11749,
       "length": 9,
       "value": "\"enabled\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "BooleanLiteral",
       "offset": 11760,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "StringLiteral",
       "offset": 11786,
       "length": 7,
       "value": "\"color\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "StringLiteral",
       "offset": 11795,
       "length": 9,
       "value": "\"#ff0000\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "StringLiteral",
       "offset": 11851,
       "length": 6,
       "value": "\"i18n\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "Dictionary",
       "offset": 11859,
       "length": 206,
       "value": "[(\"title\", \"Scan Barcode\"), (\"description\", \"Position the barcode within the frame\"), (\"torch\", \"Flash\"), (\"manualInput\", \"Enter Code\")]"
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "StringLiteral",
       "offset": 12079,
       "length": 9,
       "value": "\"buttons\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "Array",
       "offset": 12090,
       "length": 24,
       "value": "[\"torch\", \"manualInput\"]"
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "BooleanLiteral",
       "offset": 12151,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "StringLiteral",
       "offset": 12182,
       "length": 14,
       "value": "\"Back pressed\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "StringLiteral",
       "offset": 12226,
       "length": 15,
       "value": "\"Torch toggled\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/Skins\/PortraitCodeResponsiveOverlay.swift",
       "kind": "StringLiteral",
       "offset": 12272,
       "length": 22,
       "value": "\"Manual input pressed\""
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/LaserAnimationView.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/LaserAnimationView.swift",
       "kind": "IntegerLiteral",
       "offset": 146,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/LaserAnimationView.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/LaserAnimationView.swift",
       "kind": "IntegerLiteral",
       "offset": 308,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/LaserAnimationView.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/LaserAnimationView.swift",
       "kind": "IntegerLiteral",
       "offset": 410,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/LaserAnimationView.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/LaserAnimationView.swift",
       "kind": "FloatLiteral",
       "offset": 571,
       "length": 5,
       "value": "0.012"
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/LaserAnimationView.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/LaserAnimationView.swift",
       "kind": "FloatLiteral",
       "offset": 1708,
       "length": 4,
       "value": "0.30"
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/LaserAnimationView.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/LaserAnimationView.swift",
       "kind": "FloatLiteral",
       "offset": 1808,
       "length": 3,
       "value": "0.0"
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/LaserAnimationView.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/LaserAnimationView.swift",
       "kind": "FloatLiteral",
       "offset": 1902,
       "length": 3,
       "value": "1.0"
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/ScannerMainView.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/UI\/ScannerMainView.swift",
       "kind": "BooleanLiteral",
       "offset": 341,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/43485700-49b3-571a-9085-76551f7e05dc\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/Utils\/OverlayUtils.swift",
+      "filePath": "\/Users\/calindra\/Desktop\/atlassian-bitbucket-pipelines-runner\/temp\/b0895d66-2c03-5dc0-93b7-79040f97a239\/build\/ios\/modules\/eitri-ios-code-scanner\/EitriCodeScanner\/Utils\/OverlayUtils.swift",
       "kind": "IntegerLiteral",
       "offset": 129,
       "length": 2,

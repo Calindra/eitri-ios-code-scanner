@@ -6,47 +6,47 @@
 	<dict>
 		<key>Info.plist</key>
 		<data>
-		3H9+VJTTREl6C5eF/5rNv76+gP8=
+		M/fwTzRqe/UUC/IlqP8C0dOb8DE=
 		</data>
 		<key>Modules/EitriCodeScanner.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		O0PAiMPpNfqjkyz+ZDAnGdY7oh0=
+		+wma9LH1jQ3JnbN6n9E0oFuLN0c=
 		</data>
 		<key>Modules/EitriCodeScanner.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		jf5+nfJ2yw1bS/miBWG26ReDFK0=
+		HrUX1qMZUyR2ftJH5ORUuDIMGng=
 		</data>
 		<key>Modules/EitriCodeScanner.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		6ihhiFYVASRDMW6tx+BESl4Cma4=
+		q5AyNT2Na+Il5qyvLyK64iiFJqc=
 		</data>
 		<key>Modules/EitriCodeScanner.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		jf5+nfJ2yw1bS/miBWG26ReDFK0=
+		HrUX1qMZUyR2ftJH5ORUuDIMGng=
 		</data>
 		<key>Modules/EitriCodeScanner.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		jaZvUMx5pLMDyQPH66Gckc6vqQ8=
+		RcwCLiHB57l64rQBtu7X43hsTzs=
 		</data>
 		<key>Modules/EitriCodeScanner.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		O0PAiMPpNfqjkyz+ZDAnGdY7oh0=
+		+wma9LH1jQ3JnbN6n9E0oFuLN0c=
 		</data>
 		<key>Modules/EitriCodeScanner.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		aGfvQUk1O2E6729QCraKyUV3CuI=
+		76TohamXaMrp/oxBpoLg5lETw+0=
 		</data>
 		<key>Modules/EitriCodeScanner.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		oayromS8x1OTYunLiH3sgMyEG9U=
+		r1GMFVXJ3L61rQvyIHNoqfekjSw=
 		</data>
 		<key>Modules/EitriCodeScanner.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		aGfvQUk1O2E6729QCraKyUV3CuI=
+		76TohamXaMrp/oxBpoLg5lETw+0=
 		</data>
 		<key>Modules/EitriCodeScanner.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		K0O5sfLXBHGpIqu/C6dFS0HhnWw=
+		yRa2vM4n/aPGyQJCVGg4uFYa6JU=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -55,70 +55,70 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			QpimgjFiRdPoXG3kbwqKZKkTXCYTwLt9jcSTP9OEx24=
+			1UuF6NIGOiYeMajh6TpXHLmwh1TKltYGS5X+R9dSNzI=
 			</data>
 		</dict>
 		<key>Modules/EitriCodeScanner.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			8MgBWrV65H5/xfn4kjDC7d+s8MG6UNy2Cl2VNZrsX7Q=
+			mYQrD6QbKES620bW7w8kWoiWGDcrSuYpsT6l6D1p9G0=
 			</data>
 		</dict>
 		<key>Modules/EitriCodeScanner.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			vhwP287ZgIaxrHFl4DD51TGM8H4zS2INRTPx/CnAzww=
+			+Ou93m1p6kfcvQLNWVu9wVzqIbPU7VK9Qbt5p+8Ei1M=
 			</data>
 		</dict>
 		<key>Modules/EitriCodeScanner.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			8MgBWrV65H5/xfn4kjDC7d+s8MG6UNy2Cl2VNZrsX7Q=
+			mYQrD6QbKES620bW7w8kWoiWGDcrSuYpsT6l6D1p9G0=
 			</data>
 		</dict>
 		<key>Modules/EitriCodeScanner.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			A5iBMUzdtv6WRfBPt76yjkg/324dIlf2Ea2iaDiK/ts=
+			0jwylXBoErCxGTDi8L98LtCKJ+AMwWsOQy3oCJcogPA=
 			</data>
 		</dict>
 		<key>Modules/EitriCodeScanner.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			QpimgjFiRdPoXG3kbwqKZKkTXCYTwLt9jcSTP9OEx24=
+			1UuF6NIGOiYeMajh6TpXHLmwh1TKltYGS5X+R9dSNzI=
 			</data>
 		</dict>
 		<key>Modules/EitriCodeScanner.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			4zrb7Z/nywsyuHzDnieDeA4L+3aNCnGthNrcROeGEaU=
+			BfZrfNWYdyB7HKitSe1gnlrsMt8eEn7gP3Mt/Sefmro=
 			</data>
 		</dict>
 		<key>Modules/EitriCodeScanner.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			EOBMLCkK6a+ItvuSNzPLDGJKBlDvw3gbBMe2P9bbWZA=
+			7LXqRS9QoZBPKCUWEpHcR1wDBnf7fRjPj1mY6B5P/Z4=
 			</data>
 		</dict>
 		<key>Modules/EitriCodeScanner.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			4zrb7Z/nywsyuHzDnieDeA4L+3aNCnGthNrcROeGEaU=
+			BfZrfNWYdyB7HKitSe1gnlrsMt8eEn7gP3Mt/Sefmro=
 			</data>
 		</dict>
 		<key>Modules/EitriCodeScanner.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			fDw0GBVA3flIjuS4ZifrcW8P4Ll3mSVsx2ntbTypGoE=
+			RBVCUsFXbcSsLZr4O6/G1xxX9SdBmRmXqRlFeWT+Gns=
 			</data>
 		</dict>
 	</dict>
