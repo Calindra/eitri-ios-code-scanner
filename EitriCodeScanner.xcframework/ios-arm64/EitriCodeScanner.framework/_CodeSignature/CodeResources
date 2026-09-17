@@ -6,7 +6,7 @@
 	<dict>
 		<key>Info.plist</key>
 		<data>
-		KTHW1321U6CcQ9hnEZLZwiGbAqw=
+		3B4sh+ZiUVPX3a1ujswMGtPvBYM=
 		</data>
 		<key>Modules/EitriCodeScanner.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
@@ -14,19 +14,19 @@
 		</data>
 		<key>Modules/EitriCodeScanner.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		dv7lUg+mU+7c69qzaduUKgTrOdc=
+		MZoJCsk5WYiNEDlkCzzgrVyvU88=
 		</data>
 		<key>Modules/EitriCodeScanner.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		uXsGyqDPJz8GegOZ1Z/UJHxoKKM=
+		i6F4yXqlS8ofrY07PBa7fxXl+D4=
 		</data>
 		<key>Modules/EitriCodeScanner.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		dv7lUg+mU+7c69qzaduUKgTrOdc=
+		MZoJCsk5WYiNEDlkCzzgrVyvU88=
 		</data>
 		<key>Modules/EitriCodeScanner.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		b9YXvQwYX2l0dLdTd4wclcwHFMY=
+		sH2Jq5xDudZ45VwZMJ65123OoPM=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -42,28 +42,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			HWAmU94BIkfstlMgriv0NpL0Ex7AP1QKPlh3TEL+hmY=
+			bW1C3GMnHp5a1xqAgTSjN9czgjCTTyCGDm7HezatLbU=
 			</data>
 		</dict>
 		<key>Modules/EitriCodeScanner.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			bd6TplWbf8qzDv8mOXjJG1NsXaXUfLXjU4nWG9mcKFo=
+			qZnzww+kX3JWhpC6PRnl/xdB4uR/E3vffG85myG2o88=
 			</data>
 		</dict>
 		<key>Modules/EitriCodeScanner.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			HWAmU94BIkfstlMgriv0NpL0Ex7AP1QKPlh3TEL+hmY=
+			bW1C3GMnHp5a1xqAgTSjN9czgjCTTyCGDm7HezatLbU=
 			</data>
 		</dict>
 		<key>Modules/EitriCodeScanner.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			HWsqDvaN6epgF/3iIdv2SUpg5hZHuXQIrmwYF7r8g90=
+			VDPOUjWBpZYVxzlXGUxEeJ9uAIMEgc0VtBCsDpH34aw=
 			</data>
 		</dict>
 	</dict>
